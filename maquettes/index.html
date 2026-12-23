@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maquettes – apprentissage du piano</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Maquettes d’une application d’apprentissage du piano en français : choix du profil, notes tombantes au-dessus d’un clavier, travail en boucle, écho d’oreille, résultats et planche de composants. Deux thèmes, un sombre et précis, un clair et simple pour enfant. Un menu en haut passe d’un écran à l’autre.">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="maquettes.css">
+<script src="maquettes.js" defer></script>
+</head>
+<body data-theme="ebene">
+<p class="portrait" data-theme="ebene">Écrans prévus en paysage : tourne ton appareil.</p>
+<svg class="sprite" aria-hidden="true"><symbol id="i-pause" viewBox="0 0 24 24"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></symbol><symbol id="i-oeil" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol><symbol id="i-piano" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 14v6M15 14v6M8 4v10h2V4M14 4v10h2V4"/></symbol><symbol id="i-personne" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></symbol><symbol id="i-enfant" viewBox="0 0 24 24"><circle cx="12" cy="11" r="7"/><path d="M9.5 10h.01M14.5 10h.01M9 13.5c1.8 1.7 4.2 1.7 6 0"/></symbol><symbol id="i-crayon" viewBox="0 0 24 24"><path d="M4 20l1-4L16 5l3 3L8 19z"/><path d="M14 7l3 3"/></symbol><symbol id="i-ecouter" viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15 9a4 4 0 0 1 0 6M18 6a8 8 0 0 1 0 12"/></symbol><symbol id="i-indice" viewBox="0 0 24 24"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.2 1 2V17h6v-.3c0-.8.4-1.5 1-2A7 7 0 0 0 12 2z"/></symbol><symbol id="i-passer" viewBox="0 0 24 24"><path d="M5 5l10 7-10 7zM19 5v14"/></symbol><symbol id="i-retour" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></symbol><symbol id="i-suite" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol><symbol id="i-lecture" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></symbol><symbol id="i-livre" viewBox="0 0 24 24"><path d="M2 4h7a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H2zM22 4h-7a3 3 0 0 0-3 3v13a2 2 0 0 1 2-2h8z"/></symbol><symbol id="i-musique" viewBox="0 0 24 24"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></symbol><symbol id="i-boucle" viewBox="0 0 24 24"><path d="M17 2l4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14M7 22l-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></symbol><symbol id="i-etoile" viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></symbol><symbol id="i-coche" viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></symbol><symbol id="i-charge" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-9-9"/></symbol><symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7h.01"/></symbol><symbol id="i-alerte" viewBox="0 0 24 24"><path d="M12 3 2 20h20zM12 10v4M12 17h.01"/></symbol></svg>
+<nav class="barre" data-theme="ebene" aria-label="Écrans de la maquette"><a href="#profils">Profils</a><a href="#jeu-technique">Jeu</a><a href="#jeu-guide">Jeu guidé</a><a href="#boucle">Boucle</a><a href="#oreille">Oreille</a><a href="#resultat-technique">Bilan</a><a href="#resultat-guide">Bilan guidé</a><a href="#accueil-guide">Accueil</a><a href="#composants">Composants</a></nav>
+<main>
+<section id="profils" class="ecran" data-theme="ivoire" aria-label="Choix du profil" hidden>
+<div class="centre">
+<h1 class="titre-xxl">Qui joue ?</h1>
+<div class="profils">
+<a class="profil" href="#jeu-technique"><svg class="ic geante" aria-hidden="true"><use href="#i-personne"/></svg><strong>Adulte</strong><span>Mode technique</span></a>
+<a class="profil" href="#accueil-guide"><svg class="ic geante" aria-hidden="true"><use href="#i-enfant"/></svg><strong>Enfant</strong><span>Mode guide</span></a>
+</div>
+<button type="button" class="btn discret"><svg class="ic " aria-hidden="true"><use href="#i-crayon"/></svg>Modifier</button>
+</div>
+</section>
+<section id="jeu-technique" class="ecran" data-theme="ebene" aria-label="Jeu, mode technique" hidden>
+<div class="jeu" data-jeu="technique">
+<header class="entete"><button type="button" class="btn icone" aria-label="Pause"><svg class="ic " aria-hidden="true"><use href="#i-pause"/></svg></button>
+<div class="titre-jeu"><h1>Au clair de la lune</h1><p>Tempo 100 % · 80 bpm</p></div>
+<dl class="scores"><div><dt>Justesse</dt><dd>86 %</dd></div><div><dt>Rythme</dt><dd>67 %</dd></div></dl>
+<p class="connecte"><svg class="ic " aria-hidden="true"><use href="#i-piano"/></svg><span>Casio connecté</span></p>
+<button type="button" class="btn aides" aria-pressed="false"><svg class="ic " aria-hidden="true"><use href="#i-oeil"/></svg>Aides</button></header>
+<div class="carte-morceau" data-carte="jeu"></div>
+<div class="piste"></div>
+<div class="clavier"></div>
+</div>
+</section>
+<section id="jeu-guide" class="ecran" data-theme="ivoire" aria-label="Jeu, mode guide" hidden>
+<div class="jeu guide" data-jeu="guide">
+<header class="entete"><button type="button" class="btn icone" aria-label="Pause"><svg class="ic " aria-hidden="true"><use href="#i-pause"/></svg></button>
+<div class="titre-jeu"><h1>Au clair de la lune</h1><p>Main droite, tout doucement</p></div>
+<button type="button" class="btn aides" aria-pressed="true"><svg class="ic " aria-hidden="true"><use href="#i-oeil"/></svg>Aides</button></header>
+<div class="piste"></div>
+<div class="clavier"></div>
+</div>
+</section>
+<section id="boucle" class="ecran" data-theme="ebene" aria-label="Réglage de la boucle" hidden>
+<div class="boucle-page">
+<header class="ligne"><h1>Travailler en boucle</h1><p class="doux" id="boucle-resume" aria-live="polite">Mesures 5 à 8</p>
+<a class="btn principal pousse" href="#jeu-technique"><svg class="ic " aria-hidden="true"><use href="#i-boucle"/></svg>Lancer la boucle</a></header>
+<div class="mesures" role="group" aria-label="Mini-carte : touche la première puis la dernière mesure de la boucle"></div>
+<div class="reglages">
+<div class="tempo"><label for="tempo">Tempo <output id="tempo-val" for="tempo">75 %</output></label>
+<div class="curseur"><button type="button" class="btn icone" data-pas="-5" aria-label="Ralentir de 5 %">−</button>
+<input type="range" id="tempo" min="25" max="125" step="5" value="75">
+<button type="button" class="btn icone" data-pas="5" aria-label="Accélérer de 5 %">+</button></div></div>
+<fieldset class="segment"><legend>Main</legend><div><label><input type="radio" name="main-b" checked><span>Droite</span></label><label><input type="radio" name="main-b"><span>Gauche</span></label><label><input type="radio" name="main-b"><span>Les deux</span></label></div></fieldset>
+<fieldset class="segment"><legend>Mode</legend><div><label><input type="radio" name="mode-b"><span>Attendre la bonne note</span></label><label><input type="radio" name="mode-b" checked><span>Au métronome</span></label></div></fieldset>
+<div class="auto"><div class="ligne"><span id="auto-l">Auto-BPM</span>
+<button type="button" role="switch" class="inter" aria-checked="true" aria-labelledby="auto-l"><i></i></button></div>
+<p>+5 après 2 réussites à plus de 90 %</p>
+<p class="doux ligne"><span class="pastilles" aria-hidden="true"><i class="plein"></i><i></i></span>1 réussite sur 2</p></div>
+</div></div>
+</section>
+<section id="oreille" class="ecran" data-theme="ivoire" aria-label="Écho d’oreille" hidden>
+<div class="oreille">
+<header class="ligne"><div><h1>Écho d’oreille</h1><p class="doux">Écoute, puis rejoue.</p></div><span class="pousse"><button type="button" class="btn aides" aria-pressed="false"><svg class="ic " aria-hidden="true"><use href="#i-oeil"/></svg>Aides</button></span></header>
+<div class="oreille-milieu">
+<ol class="ronds" aria-label="2 notes trouvées sur 4">
+<li class="trouve">1<svg class="ic " aria-hidden="true"><use href="#i-coche"/></svg><span class="sr">trouvée</span></li><li class="trouve">2<svg class="ic " aria-hidden="true"><use href="#i-coche"/></svg><span class="sr">trouvée</span></li><li class="courant">3<span class="sr">à toi</span></li><li>4</li></ol>
+<div class="ligne actions"><button type="button" class="btn principal"><svg class="ic " aria-hidden="true"><use href="#i-ecouter"/></svg>Réécouter</button>
+<button type="button" class="btn secondaire"><svg class="ic " aria-hidden="true"><use href="#i-indice"/></svg>Un indice</button>
+<button type="button" class="btn discret"><svg class="ic " aria-hidden="true"><use href="#i-passer"/></svg>Passer</button></div></div>
+<div class="clavier" data-clavier="oreille"></div></div>
+</section>
+<section id="resultat-technique" class="ecran" data-theme="ebene" aria-label="Bilan, mode technique" hidden>
+<div class="bilan">
+<header class="ligne"><div><h1>Au clair de la lune</h1><p class="doux">68 notes attendues</p></div><div class="etoiles pousse" role="img" aria-label="2 étoiles sur 3"><svg class="ic gagnee" aria-hidden="true"><use href="#i-etoile"/></svg><svg class="ic gagnee" aria-hidden="true"><use href="#i-etoile"/></svg><svg class="ic vide" aria-hidden="true"><use href="#i-etoile"/></svg></div></header>
+<div class="bilan-grille">
+<div><dl class="grands"><div><dt>Justesse</dt><dd>94 %</dd><dd class="doux">64 sur 68 à la bonne hauteur</dd></div>
+<div><dt>Rythme</dt><dd>88 %</dd><dd class="doux">56 sur 64 à temps</dd></div></dl></div>
+<div><h2>Par verdict</h2><ul class="compte">
+<li class="v-juste"><b>✓</b><span>Justes, à temps</span><em>56</em></li>
+<li class="v-decalee"><b>←</b><span>En avance</span><em>3</em></li>
+<li class="v-decalee"><b>→</b><span>En retard</span><em>5</em></li>
+<li class="v-manquee"><b>○</b><span>Manquées</span><em>4</em></li>
+<li class="v-fausse"><b>✕</b><span>Fausses, en plus</span><em>2</em></li></ul></div>
+<div><h2>Écart moyen : +21 ms</h2>
+<div class="axe" role="img" aria-label="Écart moyen de 21 millisecondes de retard, sur un axe de 100 millisecondes d’avance à 100 de retard"><i class="zero"></i><i class="point"></i></div>
+<p class="axe-leg"><span>← Avance 100</span><span>0</span><span>100 Retard →</span></p>
+<h2>Mesures difficiles</h2><p>Mesure 7 : 5 erreurs<br>Mesure 11 : 3 erreurs</p></div></div>
+<footer class="ligne"><a class="btn principal" href="#boucle"><svg class="ic " aria-hidden="true"><use href="#i-boucle"/></svg>Travailler la mesure 7 en boucle</a><a class="btn secondaire" href="#jeu-technique"><svg class="ic " aria-hidden="true"><use href="#i-retour"/></svg>Recommencer</a></footer></div>
+</section>
+<section id="resultat-guide" class="ecran" data-theme="ivoire" aria-label="Bravo" hidden>
+<div class="centre">
+<div class="etoiles geantes" role="img" aria-label="2 étoiles sur 3"><svg class="ic gagnee" aria-hidden="true"><use href="#i-etoile"/></svg><svg class="ic gagnee" aria-hidden="true"><use href="#i-etoile"/></svg><svg class="ic vide" aria-hidden="true"><use href="#i-etoile"/></svg></div>
+<h1 class="titre-xxl">Bravo !</h1>
+<p class="grand">Ta main droite connaît la chanson.</p>
+<p class="gain">+20 XP</p>
+<div class="ligne"><a class="btn secondaire" href="#jeu-guide"><svg class="ic " aria-hidden="true"><use href="#i-retour"/></svg>Encore !</a><a class="btn principal" href="#accueil-guide">Continuer<svg class="ic " aria-hidden="true"><use href="#i-suite"/></svg></a></div></div>
+</section>
+<section id="accueil-guide" class="ecran" data-theme="ivoire" aria-label="Séance du jour" hidden>
+<div class="accueil">
+<header class="ligne"><h1>Ta séance du jour</h1><p class="xp pousse"><svg class="ic gagnee" aria-hidden="true"><use href="#i-etoile"/></svg>340 XP</p></header>
+<ol class="activites">
+<li class="faite"><svg class="ic geante" aria-hidden="true"><use href="#i-ecouter"/></svg><strong>Écho d’oreille</strong><span><svg class="ic " aria-hidden="true"><use href="#i-coche"/></svg>C’est fait</span></li>
+<li class="prochaine" aria-current="step"><svg class="ic geante" aria-hidden="true"><use href="#i-livre"/></svg><strong>Une leçon</strong><span>Trois notes : Do, Ré, Mi</span></li>
+<li><svg class="ic geante" aria-hidden="true"><use href="#i-musique"/></svg><strong>Un morceau</strong><span>Au clair de la lune</span></li></ol>
+<a class="btn principal demarrer" href="#jeu-guide"><svg class="ic " aria-hidden="true"><use href="#i-lecture"/></svg>Démarrer la leçon</a></div>
+</section>
+<section id="composants" class="ecran" data-theme="ivoire" aria-label="Planche des composants" hidden>
+<div class="planche"></div>
+</section>
+</main>
+</body>
+</html>

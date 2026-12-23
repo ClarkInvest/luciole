@@ -1,0 +1,107 @@
+/* Généré par generer.py : ne pas modifier à la main. */
+:root {
+  --font-sans: 'Atkinson Hyperlegible Next', 'Atkinson Hyperlegible', system-ui, 'Segoe UI', Roboto, sans-serif;
+  --esp-0: 0px;
+  --esp-1: 4px;
+  --esp-2: 8px;
+  --esp-3: 12px;
+  --esp-4: 16px;
+  --esp-5: 24px;
+  --esp-6: 32px;
+  --esp-7: 48px;
+  --esp-8: 64px;
+  --duree-fast: 120ms;
+  --duree-base: 200ms;
+  --courbe: cubic-bezier(.2,.8,.2,1);
+}
+:root, [data-theme="ebene"] {
+  --bg: #15161a;
+  --surface: #1f2127;
+  --surface-2: #2b2e36;
+  --border: #3a3e48;
+  --border-input: #7f8593;
+  --text: #f4f0e6;
+  --text-muted: #b6b8c0;
+  --accent: #f4f0e6;
+  --on-accent: #15161a;
+  --piste: #0e0f12;
+  --piste-ligne: #33363f;
+  --main-droite: #6ea6ff;
+  --on-main-droite: #0a1730;
+  --main-gauche: #2fa37c;
+  --on-main-gauche: #04140e;
+  --juste: #b4ee5a;
+  --decalee: #ffa63d;
+  --fausse: #ff7272;
+  --etoile: #f4cf4b;
+  --etoile-contour: #f4cf4b;
+  --touche-blanche: #fbf8f0;
+  --touche-noire: #26282e;
+  --on-touche-blanche: #15161a;
+  --on-touche-noire: #f4f0e6;
+  --touche-droite: #2563d9;
+  --touche-gauche: #12714a;
+  --on-touche-active: #ffffff;
+  --texte-sm: 0.875rem;
+  --ligne-sm: 1.25rem;
+  --texte-base: 1rem;
+  --ligne-base: 1.5rem;
+  --texte-lg: 1.25rem;
+  --ligne-lg: 1.75rem;
+  --texte-xl: 1.75rem;
+  --ligne-xl: 2.125rem;
+  --texte-display: 2.75rem;
+  --ligne-display: 3rem;
+  --rayon-sm: 4px;
+  --rayon-md: 6px;
+  --rayon-lg: 10px;
+  --cible: 48px;
+  color-scheme: dark;
+}
+[data-theme="ivoire"] {
+  --bg: #f8f3e6;
+  --surface: #fffdf8;
+  --surface-2: #efe7d3;
+  --border: #dccfb2;
+  --border-input: #83785f;
+  --text: #1b1a17;
+  --text-muted: #5a5345;
+  --accent: #1b1a17;
+  --on-accent: #fffdf8;
+  --piste: #fffdf8;
+  --piste-ligne: #dccfb2;
+  --main-droite: #2563d9;
+  --on-main-droite: #ffffff;
+  --main-gauche: #12714a;
+  --on-main-gauche: #ffffff;
+  --juste: #548000;
+  --decalee: #b85c00;
+  --fausse: #c42032;
+  --etoile: #f2b81f;
+  --etoile-contour: #1b1a17;
+  --touche-blanche: #ffffff;
+  --touche-noire: #1b1a17;
+  --on-touche-blanche: #1b1a17;
+  --on-touche-noire: #fffdf8;
+  --touche-droite: #2563d9;
+  --touche-gauche: #12714a;
+  --on-touche-active: #ffffff;
+  --texte-sm: 0.9844rem;
+  --ligne-sm: 1.406rem;
+  --texte-base: 1.125rem;
+  --ligne-base: 1.688rem;
+  --texte-lg: 1.406rem;
+  --ligne-lg: 1.969rem;
+  --texte-xl: 1.969rem;
+  --ligne-xl: 2.391rem;
+  --texte-display: 3.094rem;
+  --ligne-display: 3.375rem;
+  --rayon-sm: 8px;
+  --rayon-md: 14px;
+  --rayon-lg: 22px;
+  --cible: 64px;
+  color-scheme: light;
+}
+@media (min-width: 1100px) and (min-height: 700px) {
+  :root { font-size: 112.5%; }
+}
