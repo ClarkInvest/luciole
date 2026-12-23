@@ -1,3 +1,64 @@
+===== Partitions
+Musique du domaine public. Saisies libres de musetrainer et de Mutopia, adaptées ici : niveaux simplifiés,
+mains séparées, notes ramenées sur un clavier de 61 touches.
+
+Partitions sous licence Creative Commons Attribution - Partage dans les mêmes conditions (CC BY-SA)
+https://creativecommons.org/licenses/by-sa/2.5/deed.fr
+https://creativecommons.org/licenses/by-sa/3.0/deed.fr
+https://creativecommons.org/licenses/by-sa/4.0/deed.fr
+Les versions adaptées de ces morceaux sont proposées sous la licence CC BY-SA 4.0.
+
+- Air en fa majeur, saisie par un contributeur anonyme, licence CC BY-SA 2.5 : https://www.mutopiaproject.org/ftp/BachJS/BWVAnh131/air/
+- Mélodie, saisie par Philippe Hézaine, licence CC BY-SA 2.5 : https://www.mutopiaproject.org/ftp/SchumannR/O68/schumann-op68-01-melodie/
+- Air en do majeur, saisie par Javier Ruiz-Alma, licence CC BY-SA 4.0 : https://www.mutopiaproject.org/ftp/ClementiM/O42/clementi-op42/
+- Marche militaire, saisie par Philippe Hézaine, licence CC BY-SA 2.5 : https://www.mutopiaproject.org/ftp/SchumannR/O68/schumann-op68-02-marche-militaire/
+- Petit prélude en do majeur, saisie par Hajo Dezelski, licence CC BY-SA 3.0 : https://www.mutopiaproject.org/ftp/BachJS/BWV939/bwv-939/
+- Pauvre orpheline, saisie par Philippe Hézaine, licence CC BY-SA 2.5 : https://www.mutopiaproject.org/ftp/SchumannR/O68/schumann-op68-06-pauvre-orpheline/
+- Le cavalier sauvage, saisie par Philippe Hézaine, licence CC BY-SA 2.5 : https://www.mutopiaproject.org/ftp/SchumannR/O68/schumann-op68-08-cavalier-sauvage/
+- Valse en ré majeur, saisie par Javier Ruiz-Alma, licence CC BY-SA 4.0 : https://www.mutopiaproject.org/ftp/ClementiM/O42/clementi-op42/
+- Gnossienne n° 1, saisie par Knute Snortum, licence CC BY-SA 4.0 : https://www.mutopiaproject.org/ftp/SatieE/Gnossienne/no_1/
+- Invention n° 1, saisie par Jeff Covey, licence CC BY-SA 3.0 : https://www.mutopiaproject.org/ftp/BachJS/BWV772/bach-invention-01/
+
+Autres partitions, dans le domaine public
+
+- Menuet en fa majeur : https://www.mutopiaproject.org/ftp/MozartWA/KV2/menuet_k2/
+- En mai : https://www.mutopiaproject.org/ftp/BehrF/in_may_piano/
+- Vieille chanson française : https://www.mutopiaproject.org/ftp/TchaikovskyPI/O39/16OldFrenchSong/
+- Prière du matin : https://www.mutopiaproject.org/ftp/TchaikovskyPI/O39/01MorningPrayer/
+- Menuet en sol mineur : https://www.mutopiaproject.org/ftp/BachJS/BWVAnh115/anna-magdalena-05/
+- Polonaise en sol mineur : https://www.mutopiaproject.org/ftp/BachJS/BWVAnh119/BWV-119/
+- Musette en ré majeur : https://www.mutopiaproject.org/ftp/BachJS/BWVAnh126/anna-magdalena-22/
+- Marche des soldats de bois : https://www.mutopiaproject.org/ftp/TchaikovskyPI/O39/05MarchOfTheWoodenSoldiers/
+- La candeur : https://www.mutopiaproject.org/ftp/BurgmullerJFF/O100/25EF-01/
+- Innocence : https://www.mutopiaproject.org/ftp/BurgmullerJFF/O100/25EF-05/
+- L’arabesque : https://www.mutopiaproject.org/ftp/BurgmullerJFF/O100/25EF-02/
+- Siciliano : https://www.mutopiaproject.org/ftp/MuellerAE/muller-siciliano/
+- Pastorale : https://www.mutopiaproject.org/ftp/BurgmullerJFF/O100/25EF-03/
+- Le premier Noël : https://www.mutopiaproject.org/ftp/Traditional/first_noel/
+- Prélude en la majeur : https://www.mutopiaproject.org/ftp/ChopinFF/O28/Chop-28-7/
+- Sonatine en do, 1er mouvement : https://www.mutopiaproject.org/ftp/ClementiM/O36/sonatina-1/
+- Sonate en la majeur, thème : https://www.mutopiaproject.org/ftp/MozartWA/KV331/KV331_1_1_tema/
+- Prélude en do majeur : https://github.com/musetrainer/library/blob/master/scores/Prelude_I_in_C_major_BWV_846_-_Well_Tempered_Clavier_First_Book.mxl
+- Gymnopédie n° 1 : https://github.com/musetrainer/library/blob/master/scores/Gymnopdie_No._1__Satie.mxl
+- Gymnopédie n° 3 : https://www.mutopiaproject.org/ftp/SatieE/gymnopedie_3/
+- Prélude en mi mineur : https://github.com/musetrainer/library/blob/master/scores/Prlude_No._4_in_E_Minor_Op._28_-_Frdric_Chopin.mxl
+- Prélude en do mineur : https://www.mutopiaproject.org/ftp/ChopinFF/O28/Chop-28-20/
+- Valse en la mineur : https://github.com/musetrainer/library/blob/master/scores/Waltz_in_A_MinorChopin.mxl
+- Sonate n° 20, menuet : https://www.mutopiaproject.org/ftp/BeethovenLv/O49/LVB_Sonate_49no2_2/
+- Invention n° 4 : https://www.mutopiaproject.org/ftp/BachJS/BWV775/bach-invention-04/
+- Tambourin : https://www.mutopiaproject.org/ftp/RameauJP/tambourin/
+- Sonatine op. 20 n° 1, allegro : https://www.mutopiaproject.org/ftp/KuhlauF/O20/sonatine-1-allegro/
+- La mort d’Åse : https://www.mutopiaproject.org/ftp/GriegE/O46/02-lamortdase/
+- Sonate au clair de lune, 1er mouvement : https://github.com/musetrainer/library/blob/master/scores/Sonate_No._14_Moonlight_1st_Movement.mxl
+- Sonate facile, 1er mouvement : https://github.com/musetrainer/library/blob/master/scores/Mozart_-_Piano_Sonata_No._16_-_Allegro.mxl
+- Valse en la bémol : https://www.mutopiaproject.org/ftp/BrahmsJ/O39/waltz-op39-15/
+- Sonate pathétique, adagio : https://www.mutopiaproject.org/ftp/BeethovenLv/O13/pathetique-2/
+- La goutte d’eau, prélude : https://www.mutopiaproject.org/ftp/ChopinFF/O28/Chop-28-15/
+- Nocturne en mi bémol : https://github.com/musetrainer/library/blob/master/scores/Chopin_-_Nocturne_Op_9_No_2_E_Flat_Major.mxl
+- Arabesque n° 1 : https://www.mutopiaproject.org/ftp/DebussyC/L66/debussy_Arabesque_1/
+- Clair de lune : https://github.com/musetrainer/library/blob/master/scores/Clair_de_Lune__Debussy.mxl
+- Maple Leaf Rag : https://www.mutopiaproject.org/ftp/JoplinS/maple/
+
 ===== react
 MIT License
 
